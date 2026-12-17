@@ -184,6 +184,40 @@
   .divider { border: 0; border-top: 1px solid var(--rule); margin: 0; }
   footer { padding: 32px 0 48px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
   footer .links { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 10px; }
+  .wset { align-items: start; }
+  .gal { background: linear-gradient(180deg,#15141f,#1b1a27 50%,#13121b); color: #fff; padding: 120px 0 130px; overflow: hidden; }
+  .gal h2 { color: #fff; font-family: -apple-system,"Hiragino Sans","Yu Gothic",sans-serif; font-weight: 300; font-size: clamp(32px,4.8vw,58px); line-height: 1.4; letter-spacing: .03em; margin: 18px 0 0; }
+  .gal h3 { color: #fff; font-family: inherit; font-weight: 400; font-size: clamp(20px,2.3vw,26px); letter-spacing: .03em; line-height: 1.6; margin: 0; }
+  .gal[data-l=en] h2, .gal[data-l=en] h3 { letter-spacing: -.01em; line-height: 1.2; }
+  .gal[data-l=ja] h2 { font-size: clamp(30px,3.3vw,37px); white-space: nowrap; line-height: 1.6; }
+  .gal[data-l=en] h2 { font-size: clamp(32px,3.7vw,44px); }
+  .gal .kick { font-size: 11px; letter-spacing: .26em; opacity: .55; }
+  .gal p { font-size: 14px; line-height: 2; opacity: .66; margin: 18px 0 0; }
+  .gal h3 + p { margin-top: 8px; }
+  .gal img { display: block; width: 100%; height: auto; }
+  .gal .w { filter: drop-shadow(0 16px 30px rgba(0,0,0,.35)); }
+  .gal figure { margin: 0; } .gal figcaption { font-size: 13px; line-height: 1.8; margin-top: 14px; opacity: .66; } .gal figcaption b { display: block; font-weight: 600; color: #fff; }
+  .g-hero { display: grid; grid-template-columns: 1fr 300px 300px; gap: 40px; align-items: center; }
+  .g-phone { border-radius: 46px; padding: 54px 19px 20px; box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 0 0 8px #07070b, 0 40px 80px rgba(0,0,0,.5); display: grid; grid-template-columns: repeat(4,1fr); gap: 17px 16px; align-content: start; height: 610px; box-sizing: border-box; position: relative; }
+  .g-phone::before { content: "9:41"; position: absolute; top: 18px; left: 34px; font-size: 14px; font-weight: 600; color: var(--c); }
+  .g-phone .w { filter: none; } .g-phone .m { grid-column: span 4; } .g-phone .s { grid-column: span 2; }
+  .g-phone i { aspect-ratio: 1; border-radius: 13px; background: var(--i); }
+  .g-phone .dock { grid-column: span 4; display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; position: absolute; left: 10px; right: 10px; bottom: 10px; padding: 10px; border-radius: 34px; background: var(--i); }
+  .g-a { --c: #fff; --i: rgba(255,255,255,.17); background: linear-gradient(165deg,#2b2f66 0%,#7a4f8f 45%,#e0817c 80%,#f5b58a 100%); }
+  .g-b { --c: #33414d; --i: rgba(255,255,255,.5); background: linear-gradient(165deg,#cfe3ea 0%,#e9e3e6 50%,#f5d9cb 100%); margin-top: 70px; }
+  .g-sec { margin-top: 130px; } .g-row { display: grid; gap: 30px; margin-top: 38px; align-items: start; }
+  .g-2 { grid-template-columns: 1fr 1fr; } .g-4 { grid-template-columns: repeat(4,1fr); gap: 22px; }
+  .g-s { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+  .g-lock { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 130px; align-items: center; }
+  .g-ls { border-radius: 30px; padding: 46px 24px 50px; text-align: center; background: linear-gradient(165deg,#2b2f66,#7a4f8f 60%,#d07b80); }
+  .g-ls time { display: block; font-size: 88px; font-weight: 200; line-height: 1.1; letter-spacing: -.02em; }
+  .g-ls .d { font-size: 14px; } .g-ls .r { display: flex; gap: 18px; justify-content: center; align-items: center; margin-top: 12px; }
+  .g-ls .r img:first-child { width: 72px; } .g-ls .r img:last-child { width: 165px; }
+  @media (max-width: 1000px) { .g-hero { grid-template-columns: 1fr 1fr; justify-items: center; } .g-hero > div:first-child { grid-column: span 2; justify-self: start; } .g-phone { width: 300px; } }
+  @media (max-width: 700px) {
+    .gal { padding: 84px 0 90px; } .g-hero, .g-2, .g-lock { grid-template-columns: minmax(0,1fr); } .g-hero > div:first-child { grid-column: auto; } .g-b { margin-top: 6px; }
+    .g-4 { grid-template-columns: 1fr 1fr; gap: 16px; } .g-s { gap: 16px; } .g-sec, .g-lock { margin-top: 92px; }
+  }
 </style>
 </head>
 <body>
@@ -273,7 +307,7 @@
   <div class="wrap">
     <span class="eyebrow">ウィジェット</span>
     <h2>ホーム画面にも、<br>ロック画面にも。</h2>
-    <p class="lead">アプリを開かなくても、叶えた数とつぎにやりたいことが目に入ります。大きさごとに2つずつ、全部で12種類。半分は無料で使えます。</p>
+    <p class="lead">アプリを開かなくても、叶えた数とつぎにやりたいことが目に入ります。6種類を、無料で使えます。</p>
     <div class="wset">
       <div class="wcol home">
         <h3>ホーム画面<span class="tag">無料</span></h3>
@@ -281,29 +315,35 @@
         <figure><img src="img/widgets/medium_progress_ja.webp" alt="進み具合" width="338" height="158" loading="lazy"><figcaption><b>進み具合</b>つぎに叶えたい4つも一緒に。押すとその項目が開きます。</figcaption></figure>
         <figure><img src="img/widgets/large_next_ja.webp" alt="つぎに叶える" width="338" height="354" loading="lazy"><figcaption><b>つぎに叶える</b>まだ叶えていないことを、星付きから順に。</figcaption></figure>
       </div>
-      <div class="wcol home">
-        <h3>ホーム画面<span class="tag pro">プレミアム</span></h3>
-        <figure class="s"><img src="img/widgets/small_slots_ja.webp" alt="100の枠" width="158" height="158" loading="lazy"><figcaption><b>100の枠</b>叶えるたびに、枠が朱で埋まります。</figcaption></figure>
-        <figure><img src="img/widgets/medium_memory_ja.webp" alt="思い出" width="338" height="158" loading="lazy"><figcaption><b>思い出</b>叶えた日の写真を日替わりで。</figcaption></figure>
-        <figure><img src="img/widgets/medium_memory_stamp_ja.webp" alt="思い出（写真がないとき）" width="338" height="158" loading="lazy"><figcaption><b>思い出（写真がないとき）</b>写真を撮っていなくても、朱のスタンプで残ります。</figcaption></figure>
-        <figure><img src="img/widgets/large_slots_ja.webp" alt="100の枠" width="338" height="354" loading="lazy"><figcaption><b>100の枠</b>番号入り。どの「いつか」が叶ったか、ひと目で分かります。</figcaption></figure>
-      </div>
       <div class="wcol lock">
         <h3>ロック画面<span class="tag">無料</span></h3>
-        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_progress_ja.webp" alt="時計の上: 叶えた数" width="139" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
+        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_progress_ja.webp" alt="時計の上: 叶えた数" width="141" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
         <div class="slot"><img class="c" src="img/widgets/lock_circular_progress_ja.webp" alt="丸: 100のうちいくつ叶えたか" width="76" height="76" loading="lazy"><div class="r"><img src="img/widgets/lock_rect_next_ja.webp" alt="横長: つぎに叶えること（日替わり）" width="156" height="32" loading="lazy"></div></div>
         <ul><li>時計の上: 叶えた数</li><li>丸: 100のうちいくつ叶えたか</li><li>横長: つぎに叶えること（日替わり）</li></ul>
       </div>
-      <div class="wcol lock">
-        <h3>ロック画面<span class="tag pro">プレミアム</span></h3>
-        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_memory_ja.webp" alt="時計の上: 思い出" width="102" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
-        <div class="slot"><img class="c" src="img/widgets/lock_circular_year_ja.webp" alt="丸: 今年叶えた数（周りの目盛りは月）" width="76" height="76" loading="lazy"><div class="r"><img src="img/widgets/lock_rect_memory_ja.webp" alt="横長: 思い出（日替わり）" width="161" height="49" loading="lazy"></div></div>
-        <ul><li>時計の上: 思い出</li><li>丸: 今年叶えた数（周りの目盛りは月）</li><li>横長: 思い出（日替わり）</li></ul>
-      </div>
     </div>
-    <p class="hint" style="margin-top:14px">画面は見本のデータです。プレミアムでテーマの色と紙の色を変えると、ウィジェットの色も変わります。</p>
+    <p class="hint" style="margin-top:14px">画面は見本のデータです。</p>
   </div>
 </section>
+<section class="gal" data-l="ja" id="widgets-premium"><div class="wrap">
+  <div class="g-hero">
+    <div><span class="kick">PREMIUM</span><h2>叶えた数が、<br>かたちになる。</h2><p>ひとつ叶えるたびに、<br>ホーム画面の絵が少しずつ変わっていく。</p></div>
+    <div class="g-phone g-a"><img class="w m" src="img/widgets/wave_dusk_ja.webp" alt="波形（24個叶えたところ）" width="338" height="158" loading="lazy"><img class="w s" src="img/widgets/ring_dusk_ja.webp" alt="光の輪（24個叶えたところ）" width="158" height="158" loading="lazy"><img class="w s" src="img/widgets/water_dusk_ja.webp" alt="水位（24個叶えたところ）" width="158" height="158" loading="lazy"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="dock"><i></i><i></i><i></i><i></i></div></div>
+    <div class="g-phone g-b"><img class="w m" src="img/widgets/line_morning_ja.webp" alt="のびる線（24個叶えたところ）" width="338" height="158" loading="lazy"><img class="w s" src="img/widgets/water_sea_ja.webp" alt="水位（24個叶えたところ）" width="158" height="158" loading="lazy"><img class="w s" src="img/widgets/ring_morning_ja.webp" alt="光の輪（24個叶えたところ）" width="158" height="158" loading="lazy"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="dock"><i></i><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="g-sec"><h3>続けた分だけ、絵になる。</h3><p>写真はいりません。叶えた数と月だけで描きます。</p>
+    <div class="g-row g-2"><figure><img class="w" src="img/widgets/ridge_dusk_ja.webp" alt="稜線（24個叶えたところ）" width="338" height="354" loading="lazy"><figcaption><b>稜線</b>叶えた月に、山が立つ。1年が一枚の景色に。</figcaption></figure><figure><img class="w" src="img/widgets/ringL_morning_ja.webp" alt="光の輪（24個叶えたところ）" width="338" height="354" loading="lazy"><figcaption><b>光の輪</b>100本のうち、叶えた分だけ灯る。</figcaption></figure></div>
+    <div class="g-row g-2"><figure><img class="w" src="img/widgets/wave_dusk_ja.webp" alt="波形（24個叶えたところ）" width="338" height="158" loading="lazy"><figcaption><b>波形</b>100本の音の波。叶えたところまで色がつく。</figcaption></figure><figure><img class="w" src="img/widgets/line_sea_ja.webp" alt="のびる線（24個叶えたところ）" width="338" height="158" loading="lazy"><figcaption><b>のびる線</b>この1年の積み重ねを、一本の線で。</figcaption></figure></div>
+  </div>
+  <div class="g-sec"><h3>最初の3つから、100まで。</h3><p>少ないうちも、きれいに見えるように。</p>
+    <div class="g-row g-4"><img class="w" src="img/widgets/ring_dusk3_ja.webp" alt="光の輪（3個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk_ja.webp" alt="光の輪（24個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk48_ja.webp" alt="光の輪（48個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk100_ja.webp" alt="光の輪（100個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea3_ja.webp" alt="水位（3個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea_ja.webp" alt="水位（24個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea48_ja.webp" alt="水位（48個叶えたところ）" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea100_ja.webp" alt="水位（100個叶えたところ）" width="158" height="158" loading="lazy"></div>
+  </div>
+  <div class="g-sec"><h3>壁紙に合わせて、4つの色。</h3><p>夕暮れ、朝、海、墨。ウィジェットを長押しして、ひとつずつ選べます。</p>
+    <div class="g-row g-4"><img class="w" src="img/widgets/ridge_dusk_ja.webp" alt="稜線（24個叶えたところ）" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_morning_ja.webp" alt="稜線（24個叶えたところ）" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_sea_ja.webp" alt="稜線（24個叶えたところ）" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_sumi_ja.webp" alt="稜線（24個叶えたところ）" width="338" height="354" loading="lazy"></div>
+  </div>
+  <div class="g-lock"><div><img class="w" src="img/widgets/photo_ja.webp" alt="写真と波形（24個叶えたところ）" width="338" height="158" loading="lazy"></div><div><h3>思い出の写真を、背景にすることも。</h3><p>写真を入れた日だけの、もうひとつの見せ方です。</p></div></div>
+  <div class="g-lock"><div class="g-ls"><span class="d">12月18日 金曜日</span><time>9:41</time><div class="r"><img src="img/widgets/lockring_ja.webp" alt="光の輪（24個叶えたところ）" width="76" height="76" loading="lazy"><img src="img/widgets/lockwave_ja.webp" alt="波形（24個叶えたところ）" width="172" height="76" loading="lazy"></div></div><div><h3>ロック画面にも。</h3><p>時計の下で、叶えた数がそっと光る。</p></div></div>
+</div></section>
 
 <section id="pricing" class="alt">
   <div class="wrap">
@@ -329,7 +369,7 @@
           <li><span>リスト</span><span>3つまで</span></li>
           <li><span>達成の写真</span><span>1枚 → 5枚</span></li>
           <li><span>振り返りの分析・達成記念日のお知らせ</span><span>あり</span></li>
-          <li><span>ウィジェット</span><span>6種類 → 12種類</span></li>
+          <li><span>ウィジェット</span><span>6種類 → 15種類</span></li>
           <li><span>シェアカード・テーマの色</span><span>あり</span></li>
         </ul>
       </div>
@@ -413,7 +453,7 @@
   <div class="wrap">
     <span class="eyebrow">Widgets</span>
     <h2>On your Home Screen.<br>On your Lock Screen.</h2>
-    <p class="lead">See how far you have come and what is next without opening the app. Two designs for every size, twelve in all. Half of them are free.</p>
+    <p class="lead">See how far you have come and what is next without opening the app. Six widgets, all free.</p>
     <div class="wset">
       <div class="wcol home">
         <h3>Home Screen<span class="tag">Free</span></h3>
@@ -421,29 +461,35 @@
         <figure><img src="img/widgets/medium_progress_en.webp" alt="Progress" width="338" height="158" loading="lazy"><figcaption><b>Progress</b>Your next four as well. Tap one to open it.</figcaption></figure>
         <figure><img src="img/widgets/large_next_en.webp" alt="Up next" width="338" height="354" loading="lazy"><figcaption><b>Up next</b>Things still to do, starred ones first.</figcaption></figure>
       </div>
-      <div class="wcol home">
-        <h3>Home Screen<span class="tag pro">Premium</span></h3>
-        <figure class="s"><img src="img/widgets/small_slots_en.webp" alt="100 slots" width="158" height="158" loading="lazy"><figcaption><b>100 slots</b>Each achievement fills a slot with red.</figcaption></figure>
-        <figure><img src="img/widgets/medium_memory_en.webp" alt="Memories" width="338" height="158" loading="lazy"><figcaption><b>Memories</b>A photo from a day you made it happen, changing daily.</figcaption></figure>
-        <figure><img src="img/widgets/medium_memory_stamp_en.webp" alt="Memories without a photo" width="338" height="158" loading="lazy"><figcaption><b>Memories without a photo</b>No photo? Your achievement gets a red stamp instead.</figcaption></figure>
-        <figure><img src="img/widgets/large_slots_en.webp" alt="100 slots" width="338" height="354" loading="lazy"><figcaption><b>100 slots</b>With numbers, so you can see which ones came true.</figcaption></figure>
-      </div>
       <div class="wcol lock">
         <h3>Lock Screen<span class="tag">Free</span></h3>
-        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_progress_en.webp" alt="Above the clock: how many you have done" width="130" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
+        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_progress_en.webp" alt="Above the clock: how many you have done" width="133" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
         <div class="slot"><img class="c" src="img/widgets/lock_circular_progress_en.webp" alt="Round: your progress out of 100" width="76" height="76" loading="lazy"><div class="r"><img src="img/widgets/lock_rect_next_en.webp" alt="Wide: what comes next, changing daily" width="162" height="33" loading="lazy"></div></div>
         <ul><li>Above the clock: how many you have done</li><li>Round: your progress out of 100</li><li>Wide: what comes next, changing daily</li></ul>
       </div>
-      <div class="wcol lock">
-        <h3>Lock Screen<span class="tag pro">Premium</span></h3>
-        <div class="clock"><div class="inline"><img src="img/widgets/lock_inline_memory_en.webp" alt="Above the clock: a memory" width="183" height="19" loading="lazy"></div><time aria-hidden="true">9:41</time></div>
-        <div class="slot"><img class="c" src="img/widgets/lock_circular_year_en.webp" alt="Round: done this year, with a mark for each month" width="76" height="76" loading="lazy"><div class="r"><img src="img/widgets/lock_rect_memory_en.webp" alt="Wide: a memory, changing daily" width="168" height="50" loading="lazy"></div></div>
-        <ul><li>Above the clock: a memory</li><li>Round: done this year, with a mark for each month</li><li>Wide: a memory, changing daily</li></ul>
-      </div>
     </div>
-    <p class="hint" style="margin-top:14px">Shown with sample data. If you change the accent and paper colors with Premium, the widgets change too.</p>
+    <p class="hint" style="margin-top:14px">Shown with sample data.</p>
   </div>
 </section>
+<section class="gal" data-l="en" id="en-widgets-premium"><div class="wrap">
+  <div class="g-hero">
+    <div><span class="kick">PREMIUM</span><h2>Your progress,<br>beautifully drawn.</h2><p>Every one you do changes the picture<br>on your Home Screen a little.</p></div>
+    <div class="g-phone g-a"><img class="w m" src="img/widgets/wave_dusk_en.webp" alt="Waveform with 24 done" width="338" height="158" loading="lazy"><img class="w s" src="img/widgets/ring_dusk_en.webp" alt="Ring of light with 24 done" width="158" height="158" loading="lazy"><img class="w s" src="img/widgets/water_dusk_en.webp" alt="Water with 24 done" width="158" height="158" loading="lazy"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="dock"><i></i><i></i><i></i><i></i></div></div>
+    <div class="g-phone g-b"><img class="w m" src="img/widgets/line_morning_en.webp" alt="Rising line with 24 done" width="338" height="158" loading="lazy"><img class="w s" src="img/widgets/water_sea_en.webp" alt="Water with 24 done" width="158" height="158" loading="lazy"><img class="w s" src="img/widgets/ring_morning_en.webp" alt="Ring of light with 24 done" width="158" height="158" loading="lazy"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div class="dock"><i></i><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="g-sec"><h3>A picture made of what you did.</h3><p>No photos needed. Just your count and the months.</p>
+    <div class="g-row g-2"><figure><img class="w" src="img/widgets/ridge_dusk_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"><figcaption><b>Ridges</b>A peak rises in each month you did something.</figcaption></figure><figure><img class="w" src="img/widgets/ringL_morning_en.webp" alt="Ring of light with 24 done" width="338" height="354" loading="lazy"><figcaption><b>Ring of light</b>A hundred lines, lit one by one.</figcaption></figure></div>
+    <div class="g-row g-2"><figure><img class="w" src="img/widgets/wave_dusk_en.webp" alt="Waveform with 24 done" width="338" height="158" loading="lazy"><figcaption><b>Waveform</b>A hundred bars, in color as far as you have come.</figcaption></figure><figure><img class="w" src="img/widgets/line_sea_en.webp" alt="Rising line with 24 done" width="338" height="158" loading="lazy"><figcaption><b>Rising line</b>The past year, adding up in a single line.</figcaption></figure></div>
+  </div>
+  <div class="g-sec"><h3>From your first three to a hundred.</h3><p>Made to look good from the very start.</p>
+    <div class="g-row g-4"><img class="w" src="img/widgets/ring_dusk3_en.webp" alt="Ring of light with 3 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk_en.webp" alt="Ring of light with 24 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk48_en.webp" alt="Ring of light with 48 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/ring_dusk100_en.webp" alt="Ring of light with 100 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea3_en.webp" alt="Water with 3 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea_en.webp" alt="Water with 24 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea48_en.webp" alt="Water with 48 done" width="158" height="158" loading="lazy"><img class="w" src="img/widgets/water_sea100_en.webp" alt="Water with 100 done" width="158" height="158" loading="lazy"></div>
+  </div>
+  <div class="g-sec"><h3>Four palettes to match your wallpaper.</h3><p>Dusk, morning, sea and ink. Touch and hold a widget to choose.</p>
+    <div class="g-row g-4"><img class="w" src="img/widgets/ridge_dusk_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_morning_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_sea_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"><img class="w" src="img/widgets/ridge_sumi_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"></div>
+  </div>
+  <div class="g-lock"><div><img class="w" src="img/widgets/photo_en.webp" alt="Waveform on a photo with 24 done" width="338" height="158" loading="lazy"></div><div><h3>Or set a memory behind it.</h3><p>Another look, for when you have a photo you love.</p></div></div>
+  <div class="g-lock"><div class="g-ls"><span class="d">Friday, December 18</span><time>9:41</time><div class="r"><img src="img/widgets/lockring_en.webp" alt="Ring of light with 24 done" width="76" height="76" loading="lazy"><img src="img/widgets/lockwave_en.webp" alt="Waveform with 24 done" width="172" height="76" loading="lazy"></div></div><div><h3>On your Lock Screen too.</h3><p>Your count, glowing softly under the clock.</p></div></div>
+</div></section>
 
 <section class="alt" id="en-pricing">
   <div class="wrap">
@@ -467,7 +513,7 @@
           <li><span>Ads</span><span>None</span></li>
           <li><span>Lists</span><span>Up to 3</span></li>
           <li><span>Photos per achievement</span><span>1 → 5</span></li>
-          <li><span>Widgets</span><span>6 → 12 designs</span></li>
+          <li><span>Widgets</span><span>6 → 15 designs</span></li>
           <li><span>Insights, share cards, colors</span><span>Included</span></li>
         </ul>
       </div>
