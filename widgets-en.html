@@ -32,8 +32,8 @@
 
 <main>
 <section id="grow"><div class="wrap grow">
-  <div><h2>Do one thing, light one line.</h2><p class="lead">The ring is made of a hundred lines. The water rises as you go. Pick a number to see how it looks.</p><div class="seg" role="group" aria-label="Number done"><button type="button" data-n="3" data-ring="ring_dusk3" data-water="water_sea3" aria-pressed="false">3</button><button type="button" data-n="24" data-ring="ring_dusk" data-water="water_sea" aria-pressed="true">24</button><button type="button" data-n="48" data-ring="ring_dusk48" data-water="water_sea48" aria-pressed="false">48</button><button type="button" data-n="100" data-ring="ring_dusk100" data-water="water_sea100" aria-pressed="false">100</button></div></div>
-  <div class="pair"><figure><img class="w" src="img/widgets/ring_dusk_en.webp" alt="Ring of light with 24 done" width="158" height="158" id="g-ring" loading="lazy"><figcaption>Ring of light (free)</figcaption></figure><figure><img class="w" src="img/widgets/water_sea_en.webp" alt="Water with 24 done" width="158" height="158" id="g-water" loading="lazy"><figcaption>Water (Premium)</figcaption></figure></div>
+  <div><h2>Do one thing, light one line.</h2><p class="lead">The ring has a hundred lines, and the building a hundred windows. Pick a number to see how it looks.</p><div class="seg" role="group" aria-label="Number done"><button type="button" data-n="3" data-ring="ring_dusk3" data-window="window_dusk3" aria-pressed="false">3</button><button type="button" data-n="24" data-ring="ring_dusk" data-window="window_dusk" aria-pressed="true">24</button><button type="button" data-n="48" data-ring="ring_dusk48" data-window="window_dusk48" aria-pressed="false">48</button><button type="button" data-n="100" data-ring="ring_dusk100" data-window="window_dusk100" aria-pressed="false">100</button></div></div>
+  <div class="pair"><figure><img class="w" src="img/widgets/ring_dusk_en.webp" alt="Ring of light with 24 done" width="158" height="158" id="g-ring" loading="lazy"><figcaption>Ring of light (free)</figcaption></figure><figure><img class="w" src="img/widgets/window_dusk_en.webp" alt="Lit windows with 24 done" width="158" height="158" id="g-window" loading="lazy"><figcaption>Lit windows (Premium)</figcaption></figure></div>
 </div></section>
 
 <section id="free"><div class="wrap">
@@ -61,7 +61,7 @@
   <div class="prem">
     <figure><img class="w" src="img/widgets/ridge_dusk_en.webp" alt="Ridges with 24 done" width="338" height="354" loading="lazy"><figcaption><b>Ridges</b>A peak rises in each month you did something, over the past 12 months.</figcaption></figure>
     <figure><img class="w" src="img/widgets/ringL_morning_en.webp" alt="Ring of light, large with 24 done" width="338" height="354" loading="lazy"><figcaption><b>Ring of light, large</b>All hundred lines, with room to glow.</figcaption></figure>
-    <figure class="water"><img class="w" src="img/widgets/water_sea_en.webp" alt="Water with 24 done" width="158" height="158" loading="lazy"><figcaption><b>Water</b>It fills as you go.</figcaption></figure>
+    <figure class="window"><img class="w" src="img/widgets/window_dusk_en.webp" alt="Lit windows with 24 done" width="158" height="158" loading="lazy"><figcaption><b>Lit windows</b>A hundred windows, lit from the ground floor up.</figcaption></figure>
     <figure class="wide"><img class="w" src="img/widgets/line_sea_en.webp" alt="Rising line with 24 done" width="338" height="158" loading="lazy"><figcaption><b>Rising line</b>The past year, adding up in a single line.</figcaption></figure>
     <figure><img class="w" src="img/widgets/photo_en.webp" alt="Waveform on a photo with 24 done" width="338" height="158" loading="lazy"><figcaption><b>Waveform on a photo</b>Photos from your list, a new one each day.</figcaption></figure>
     <figure><div class="onlock"><img class="" src="img/widgets/lockwave_en.webp" alt="Lock Screen waveform with 24 done" width="172" height="76" loading="lazy"></div><figcaption><b>Lock Screen waveform</b>A wide waveform under the clock.</figcaption></figure>
@@ -101,11 +101,11 @@
       });
     });
   }
-  var ring = document.getElementById('g-ring'), water = document.getElementById('g-water'), ridge = document.getElementById('c-ridge');
-  var ringAlt = ring.alt, waterAlt = water.alt;
+  var ring = document.getElementById('g-ring'), windows = document.getElementById('g-window'), ridge = document.getElementById('c-ridge');
+  var ringAlt = ring.alt, windowAlt = windows.alt;
   group('[data-ring]', function (d) {
-    ring.src = src(d.ring); water.src = src(d.water);
-    ring.alt = ringAlt.replace('24', d.n); water.alt = waterAlt.replace('24', d.n);
+    ring.src = src(d.ring); windows.src = src(d.window);
+    ring.alt = ringAlt.replace('24', d.n); windows.alt = windowAlt.replace('24', d.n);
   });
   group('button[data-mood]', function (d) {
     document.getElementById('colors').dataset.mood = d.mood;

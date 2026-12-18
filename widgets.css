@@ -70,7 +70,7 @@ figcaption b { display:block; font-size:15px; }
 .prem figure { grid-column:span 3; }
 .prem .w { filter:drop-shadow(0 18px 32px rgba(0,0,0,.42)); }
 .prem figcaption { color:var(--soft); margin-top:16px; } .prem figcaption b { color:var(--text); }
-.prem .water { grid-column:span 2; } .prem .wide { grid-column:span 4; }
+.prem .window { grid-column:span 2; } .prem .wide { grid-column:span 4; }
 .prem .onlock { border-radius:24px; background:linear-gradient(170deg,#23264f,#63457f 62%,#b96f80); aspect-ratio:338/158; display:grid; place-items:center; }
 .prem .onlock img { width:56%; }
 
@@ -104,7 +104,7 @@ footer .wrap { display:flex; gap:8px 22px; flex-wrap:wrap; }
   .wrap { padding:0 20px; } nav .sec { display:none; }
   .panel { padding:24px 20px; } .tiles .big { grid-template-columns:1fr; }
   .tiles { grid-template-columns:1fr; } .tiles .big { grid-column:auto; } .tiles .s { display:grid; grid-template-columns:158px 1fr; gap:16px; align-items:center; } .tiles .s figcaption { margin:0; }
-  .prem { gap:44px 0; } .prem figure, .prem .wide { grid-column:1/-1; } .prem .water { grid-column:1/-1; display:grid; grid-template-columns:158px 1fr; gap:18px; align-items:center; } .prem .water figcaption { margin:0; }
+  .prem { gap:44px 0; } .prem figure, .prem .wide { grid-column:1/-1; } .prem .window { grid-column:1/-1; display:grid; grid-template-columns:158px 1fr; gap:18px; align-items:center; } .prem .window figcaption { margin:0; }
   .plans { grid-template-columns:1fr; } .seg button { padding:9px 15px; } .colors .stage { padding:36px 18px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .colors .stage { transition:none; } }
